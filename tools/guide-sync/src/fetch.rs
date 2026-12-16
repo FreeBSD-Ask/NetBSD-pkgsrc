@@ -25,8 +25,13 @@ fn validated(url: &str) -> Result<Url> {
 
 fn get(url: &str, accept: Option<&str>) -> Result<Vec<u8>> {
     let parsed = validated(url)?;
-    let mut req = ureq::get(parsed.as_str())
+    let tls = native_tls::TlsConnector::new().context("初始化 TLS 连接器失败")?;
+    let agent = ureq::AgentBuilder::new()
         .timeout(Duration::from_secs(120))
+        .tls_connector(std::sync::Arc::new(tls))
+        .build();
+    let mut req = agent
+        .get(parsed.as_str())
         .set("User-Agent", "guide-sync/0.1 (+https://github.com/FreeBSD-Ask/NetBSD-pkgsrc)");
     if let Some(a) = accept {
         req = req.set("Accept", a);
@@ -73,7 +78,7 @@ pub fn fetch(pin: &crate::pin::Pin, dest: &Path) -> Result<()> {
                     saved = true;
                     break;
                 }
-                Err(e) => println!("来源失败：{e}"),
+                Err(e) => println!("来源失败：{e:#}"),
             }
         }
         if !saved {
