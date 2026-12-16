@@ -1,6 +1,6 @@
 # 第 9 章 已安装文件的目录布局
 
-pkgsrc 安装的文件组织方式与基本系统 **/usr** 目录中的类似，但有些细节不同。这是因为 pkgsrc 最初源自 FreeBSD，并沿用了其文件系统层次结构，后来又受到 NetBSD 的很大影响。不过，无论你在哪个操作系统上使用 pkgsrc，都可以期待相同的 pkgsrc 布局。
+pkgsrc 安装的文件组织方式与基本系统 **/usr** 目录中的类似，但有些细节不同。这是因为 pkgsrc 最初源自 FreeBSD，并沿用了其文件系统层次结构，后来又受到 NetBSD 的很大影响。不过，无论你在哪个操作系统上使用 pkgsrc，都可以预期相同的 pkgsrc 布局。
 
 pkgsrc 主要有四个根目录，都可以在 **bootstrap/bootstrap** 脚本中配置。以 root 身份安装 pkgsrc 时，默认位置为：
 
