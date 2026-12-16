@@ -1,0 +1,36 @@
+name: 校验
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 缓存 cargo 构建
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            tools/guide-sync/target
+          key: ${{ runner.os }}-cargo-${{ hashFiles('tools/guide-sync/Cargo.toml') }}
+
+      - name: 编译维护工具
+        run: cargo build --release --quiet --manifest-path tools/guide-sync/Cargo.toml
+
+      - name: 校验目录、文件与 H1
+        run: cargo run --quiet --manifest-path tools/guide-sync/Cargo.toml -- check
+
+      - name: 核对版本钉
+        run: cargo run --quiet --manifest-path tools/guide-sync/Cargo.toml -- audit --check-pin source-pin.json

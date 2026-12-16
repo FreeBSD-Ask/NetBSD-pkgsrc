@@ -1,0 +1,35 @@
+name: 更新目录副本
+
+on:
+  push:
+    paths:
+      - SUMMARY.md
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  mulu:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 由 SUMMARY.md 生成 mu-lu.md
+        run: |
+          set -e
+          cp SUMMARY.md mu-lu.md
+          sed -i '1s/^# Table of contents$/# 目录/' mu-lu.md
+
+      - name: 提交变更
+        run: |
+          if git diff --quiet -- mu-lu.md; then
+            echo "mu-lu.md 无变化"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add mu-lu.md
+          git commit -m "chore: 由 SUMMARY.md 生成 mu-lu.md [skip ci]"
+          git push

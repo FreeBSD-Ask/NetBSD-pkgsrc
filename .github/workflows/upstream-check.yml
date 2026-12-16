@@ -1,0 +1,36 @@
+name: 检测上游更新（手动）
+
+on:
+  workflow_dispatch:
+
+jobs:
+  upstream:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 编译维护工具
+        run: cargo build --release --quiet --manifest-path tools/guide-sync/Cargo.toml
+
+      - name: 比较上游提交与版本钉
+        id: upstream
+        shell: bash
+        run: |
+          code=0
+          cargo run --quiet --manifest-path tools/guide-sync/Cargo.toml -- upstream --pin source-pin.json > upstream-report.txt 2>&1 || code=$?
+          cat upstream-report.txt
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+
+      - name: 上传检测报告
+        uses: actions/upload-artifact@v4
+        with:
+          name: upstream-report
+          path: upstream-report.txt
+          if-no-files-found: error
+
+      - name: 上游有变化则失败提醒
+        if: steps.upstream.outputs.code == '3'
+        run: |
+          echo "::error title=上游有更新::上游 doc/guide/files 出现新提交，请按 AGENTS.md 的“同步更新方法”处理。"
+          exit 1

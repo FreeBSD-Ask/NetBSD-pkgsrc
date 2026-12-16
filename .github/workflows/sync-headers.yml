@@ -1,0 +1,35 @@
+name: 同步 H1
+
+on:
+  push:
+    paths:
+      - SUMMARY.md
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 编译维护工具
+        run: cargo build --release --quiet --manifest-path tools/guide-sync/Cargo.toml
+
+      - name: 由 SUMMARY.md 同步 H1
+        run: cargo run --quiet --manifest-path tools/guide-sync/Cargo.toml -- sync-headers
+
+      - name: 提交变更
+        run: |
+          if git diff --quiet; then
+            echo "H1 无变化"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "chore: 由 SUMMARY.md 同步 H1 [skip ci]"
+          git push

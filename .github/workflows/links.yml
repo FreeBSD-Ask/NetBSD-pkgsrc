@@ -1,0 +1,23 @@
+name: 死链检查（手动）
+
+on:
+  workflow_dispatch:
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 检查 Markdown 链接
+        uses: lycheeverse/lychee-action@v2
+        with:
+          fail: true
+          args: >-
+            --no-progress
+            --accept 200,204,403,429
+            --exclude 'ftp://.*'
+            --exclude 'https://man.netbsd.org/.*'
+            '*.md'
+            '**/*.md'

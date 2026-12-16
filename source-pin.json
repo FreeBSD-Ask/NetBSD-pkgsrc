@@ -1,0 +1,240 @@
+{
+  "upstream": "NetBSD/pkgsrc",
+  "commit": "875dbc2057fdcbea95d3758606228e05a7c86d24",
+  "files": [
+    {
+      "name": "Makefile",
+      "size": 1278,
+      "sha256": "db622760f9253390bd225224d07f477df38ba1cf74b6674bc30ccd2241151675",
+      "cvs_rev": "1.23"
+    },
+    {
+      "name": "binary.xml",
+      "size": 1677,
+      "sha256": "44d47dc454080a41051c5aebd695ee20d9d0fabfd4d34cebf3cbe39378e9442b",
+      "cvs_rev": "1.36"
+    },
+    {
+      "name": "build.xml",
+      "size": 51251,
+      "sha256": "e2f157a755051d6b6504be7a171cc1cdf9d57f01b0bc5d80dd6ec8ef40dc852f",
+      "cvs_rev": "1.93"
+    },
+    {
+      "name": "buildlink.xml",
+      "size": 23655,
+      "sha256": "2cc07b722f03d3af661f6cc18184c757a6581eb3018ad06b55153b40b08593d7",
+      "cvs_rev": "1.50"
+    },
+    {
+      "name": "bulk.xml",
+      "size": 30663,
+      "sha256": "82dcb4856f8417dfd21d47f2a0ad73782d4d9bc01319ca30994b8d1f8be746ac",
+      "cvs_rev": "1.37"
+    },
+    {
+      "name": "chapters.ent",
+      "size": 1856,
+      "sha256": "ae6e7c9986f33c998bc115cec06eceeaa1e9a1c60b18231ce713189795e744a0",
+      "cvs_rev": "1.21"
+    },
+    {
+      "name": "components.xml",
+      "size": 29340,
+      "sha256": "87ffdd489b92363897b2cd7c5833e783577fac1a2eb81f62371ae84b1fe77f89",
+      "cvs_rev": "1.69"
+    },
+    {
+      "name": "configuring.xml",
+      "size": 22068,
+      "sha256": "0d99db6ed7775d9b529ce04a0aa357498c41305fe2a5d95125d0cd6b44e777d5",
+      "cvs_rev": "1.60"
+    },
+    {
+      "name": "creating.xml",
+      "size": 20517,
+      "sha256": "e342f1afda52d4f9e5f396b5208f6ad37572e8b46465c168c94aad7b36057570",
+      "cvs_rev": "1.43"
+    },
+    {
+      "name": "devfaq.xml",
+      "size": 8026,
+      "sha256": "af1591769285f794de146a6af1933143a8ef6e3fc96052b8d06de096d0e119bc",
+      "cvs_rev": "1.17"
+    },
+    {
+      "name": "editing.xml",
+      "size": 2767,
+      "sha256": "95bd53a65bfc53b8d35f95fb889af6ebedc63bb51f5097befd14d9206a10928a",
+      "cvs_rev": "1.18"
+    },
+    {
+      "name": "examples.xml",
+      "size": 10034,
+      "sha256": "ad6c31fa36f0bcf1b0c7ffec630368aab53bf411a2abbeddbda0452e07c6ad62",
+      "cvs_rev": "1.19"
+    },
+    {
+      "name": "faq.xml",
+      "size": 23215,
+      "sha256": "ccca9fdac92324e13bf5327ef6577e6e778b8e52219a30f678e5c9adcaae3ccb",
+      "cvs_rev": "1.60"
+    },
+    {
+      "name": "files.xml",
+      "size": 6391,
+      "sha256": "0bd823f1ef186e8f3f5122b96d576c9874ee09a4482b5cbd04950cac712d64b5",
+      "cvs_rev": "1.7"
+    },
+    {
+      "name": "fill-placeholders.py",
+      "size": 2338,
+      "sha256": "575aa703117647ddc7e22933406fe6ae59676106d1b47535bb4c935678bf75fa",
+      "cvs_rev": "1.2"
+    },
+    {
+      "name": "fixes.xml",
+      "size": 104964,
+      "sha256": "814a0e6743c60f9b955d1161c4427feef8d5898f3725fd7ac434f8f6adeb088b",
+      "cvs_rev": "1.206"
+    },
+    {
+      "name": "ftp-layout.xml",
+      "size": 5693,
+      "sha256": "33fcbf43fe0fc8a8a46b87b91bea23cb12151cf4eb580b587a7c18af533f0eb9",
+      "cvs_rev": "1.16"
+    },
+    {
+      "name": "getting.xml",
+      "size": 8908,
+      "sha256": "3216b399e80d8232e98881187a719db9687e3a2cce9185f699634002a7a25136",
+      "cvs_rev": "1.38"
+    },
+    {
+      "name": "gnome.xml",
+      "size": 14591,
+      "sha256": "9ab72bb9a31b8df34199df0f68528c46a993f94d91faa7b6992f8f3b4611f934",
+      "cvs_rev": "1.15"
+    },
+    {
+      "name": "hardening.xml",
+      "size": 18316,
+      "sha256": "c41d0ca104e3f6e3aa9b0cb2250c4e910df65ece32d1b10947f6fb141d93e23d",
+      "cvs_rev": "1.8"
+    },
+    {
+      "name": "help-devel.xml",
+      "size": 1833,
+      "sha256": "279e14313db7d5de449460f5cd447c99e729433681e07cc81e8daeaca6046492",
+      "cvs_rev": "1.4"
+    },
+    {
+      "name": "help-topics.xml",
+      "size": 295,
+      "sha256": "a581f1ce7e0cb48d68b05dac21ce01c9afa39adfb66cf8c38a62be8169c78eec",
+      "cvs_rev": "1.1"
+    },
+    {
+      "name": "help-user.xml",
+      "size": 1839,
+      "sha256": "0a38cc00cb99ba92c716ad0e07ee03602b82a5f5c7cd053772f90eff95038537",
+      "cvs_rev": "1.4"
+    },
+    {
+      "name": "infr.design.xml",
+      "size": 11430,
+      "sha256": "71aefbfcc18803f86728f64aa83cdb498e758d139dec99231e2f69bbc8bfbb5b",
+      "cvs_rev": "1.10"
+    },
+    {
+      "name": "introduction.xml",
+      "size": 15537,
+      "sha256": "d02b5e7d3f44bdbaa4975b54a9a5fb1f0227879a851f03a1b50036a3822c46de",
+      "cvs_rev": "1.52"
+    },
+    {
+      "name": "logs.xml",
+      "size": 3911,
+      "sha256": "e660ceb7710452e57fec5f8144efb9025f90be597fa79093b997f6e03a7cbb9e",
+      "cvs_rev": "1.3"
+    },
+    {
+      "name": "makefile.xml",
+      "size": 10075,
+      "sha256": "cf4b0b0158036c6da47ec271813d0b3011eca9e7f747dab17470f1267b939242",
+      "cvs_rev": "1.31"
+    },
+    {
+      "name": "options.xml",
+      "size": 11047,
+      "sha256": "4fdcef19010399f43a7ba4117d5c49bdaee77aab1843407da86223f427f1d723",
+      "cvs_rev": "1.25"
+    },
+    {
+      "name": "pkginstall.xml",
+      "size": 24824,
+      "sha256": "2f1288aa188b08cd847e2022bd2762c13ab1b413991c5d307f192cce50bfe14b",
+      "cvs_rev": "1.24"
+    },
+    {
+      "name": "pkgsrc.ent",
+      "size": 318,
+      "sha256": "2f99e97d6e19a599b2f26f82b290c2bb017e06b77d4966945330401e3d1390cb",
+      "cvs_rev": "1.2"
+    },
+    {
+      "name": "pkgsrc.xml",
+      "size": 3422,
+      "sha256": "7ab6ed96554b1bba486afeb1e648a59202fe59800c825e05340a9d4c57420a62",
+      "cvs_rev": "1.46"
+    },
+    {
+      "name": "platforms.xml",
+      "size": 2531,
+      "sha256": "56b1081376e354218f1228338da90cc4bf55f2cab821fb5666215d1a7986095c",
+      "cvs_rev": "1.101"
+    },
+    {
+      "name": "plist.xml",
+      "size": 10091,
+      "sha256": "cd1b58220fd6f9d0e50a5a7a8389b9807571bb787b6677bc9019adb18215d799",
+      "cvs_rev": "1.29"
+    },
+    {
+      "name": "policies.xml",
+      "size": 2361,
+      "sha256": "e44a733ad267daf2807fd3dd8eeb0896782bb463bfc9b67985b9f5772b9c4031",
+      "cvs_rev": "1.1"
+    },
+    {
+      "name": "porting.xml",
+      "size": 2145,
+      "sha256": "dac39a1422ae61a0c2dd1f696f042e340104986ec51437c97beca6237894e305",
+      "cvs_rev": "1.7"
+    },
+    {
+      "name": "regression.xml",
+      "size": 4801,
+      "sha256": "26f79a175881fcd304b1bc67ee9f92943d96bc7cbe3dab7869f1cb40d77c28dd",
+      "cvs_rev": "1.11"
+    },
+    {
+      "name": "submit.xml",
+      "size": 11976,
+      "sha256": "95e96dcc66edfe4b06ae60c7a2b2a2ed8165a3f8648b9a9d5a8698713867437b",
+      "cvs_rev": "1.42"
+    },
+    {
+      "name": "tools.xml",
+      "size": 3412,
+      "sha256": "cde319cc4fc4ccb49b54c3949218a3d3cf49de6e6dbd95fef539399b36955ba4",
+      "cvs_rev": "1.8"
+    },
+    {
+      "name": "using.xml",
+      "size": 19957,
+      "sha256": "7b2146840b3ddc215af1e6503c5f9685add09d27d558c5db55e46b2423afea1c",
+      "cvs_rev": "1.54"
+    }
+  ]
+}

@@ -1,2 +1,60 @@
-# NetBSD-pkgsrc
-pkgsrc 指南
+# pkgsrc 指南
+
+The pkgsrc guide 的简体中文译本项目，按 GitBook 兼容的 Markdown 结构组织，目录以 `SUMMARY.md` 为唯一数据源。
+
+- 英文原址：<https://www.netbsd.org/docs/pkgsrc/index.html>
+- 上游源码：pkgsrc CVS `doc/guide/files/`（GitHub 镜像 `NetBSD/pkgsrc`）
+- 版本钉：`875dbc2057fdcbea95d3758606228e05a7c86d24`（2026-08-03），逐文件修订号见 `AGENTS.md`
+- 源文归档：`en/doc/guide/files/`
+
+## 项目状态
+
+- 源文取回与版本钉：完成（39 个文件，位级核验）
+- 目录与骨架：完成（142 个节文件、28 章、6 附录、3 个部分页）
+- 术语表：完成
+- 正文翻译：进行中
+- 审校：按 Q-A 严格标准（三审三校）执行
+
+## 目录结构
+
+```sh
+NetBSD-pkgsrc/
+├── SUMMARY.md            # 全书目录（唯一数据源）
+├── mu-lu.md              # 目录（由 SUMMARY.md 生成）
+├── CHANGELOG.md          # 编辑日志
+├── AGENTS.md             # 供 AI 代理与贡献者遵守的项目规范
+├── yi-zhe-shuo-ming.md   # 译者说明与术语表
+├── README.md             # 本文件
+├── COPYRIGHT             # 上游版权声明
+├── LICENSE               # 译文许可
+├── source-pin.json       # 版本钉（机器可读）
+├── di-N-zhang-<slug>/    # 章节目录：index.md 为章首页，节文件为 N.M.-<slug>.md
+├── fu-lu-X-<slug>/       # 附录目录：index.md 为附录首页与节文件
+├── di-*-bu-fen-*.md      # 三个部分的介绍页
+├── en/doc/guide/files/   # 英文源文归档，只读
+├── tools/guide-sync/     # 维护工具（Rust）
+└── .github/workflows/    # CI 工作流
+```
+
+## 维护
+
+常用命令（在仓库根目录执行）：
+
+```sh
+# 校验目录、文件、H1 与源文覆盖
+cargo run -q --manifest-path tools/guide-sync/Cargo.toml -- check
+
+# 审计源文并核对版本钉
+cargo run -q --manifest-path tools/guide-sync/Cargo.toml -- audit --check-pin source-pin.json
+
+# 手动触发：比较上游最新提交与版本钉
+cargo run -q --manifest-path tools/guide-sync/Cargo.toml -- upstream
+```
+
+上游有更新时，按 `AGENTS.md` 的“同步更新方法”执行。
+
+## 许可
+
+- 英文原文版权归 The NetBSD Foundation，BSD 2 条款，见 `COPYRIGHT`。
+- 中文译文按 BSD 2 条款发布，见 `LICENSE`。
+- 本译本是民间译本，不是 The NetBSD Foundation 的官方版本。
