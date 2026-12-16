@@ -62,4 +62,4 @@
 
 - 运行 `pkg_chk -N`（来自 **pkgtools/pkg_chk** 软件包）。它会告诉你已安装软件包有哪些更新的版本可用，但这些版本尚未在 pkgsrc 中更新。
 - 浏览 **pkgsrc/doc/TODO**——其中列出了建议新增的软件包，以及一些值得完成的 pkgsrc 清理与改进事项。
-- 审阅 tech-pkg 邮件列表上请求审阅的软件包。
+- 审阅 [tech-pkg](https://www.NetBSD.org/mailinglists/index.html#tech-pkg) 邮件列表上请求审阅的软件包。
