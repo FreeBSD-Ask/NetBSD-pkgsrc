@@ -2,7 +2,7 @@
 
 开发 pkgsrc 时，最权威的帮助来源是本文档，即《pkgsrc 指南》。如果在这里找不到所需内容，还有以下途径：
 
-- pkgsrc 内置帮助，在 bootstrap pkgsrc 之后即可使用。运行 `bmake help topic=…` 可以获取任何主题的帮助，例如变量名 `BUILD_DEFS`、make 目标 `do-build`、缺失的 C 或 C++ 函数 `strcasecmp`，或其他任何主题。
+- pkgsrc 内置帮助，在引导 pkgsrc 之后即可使用。运行 `bmake help topic=…` 可以获取任何主题的帮助，例如变量名 `BUILD_DEFS`、make 目标 `do-build`、缺失的 C 或 C++ 函数 `strcasecmp`，或其他任何主题。
 
   可用的帮助主题列于[附录 E：帮助主题](../fu-lu-e-bang-zhu-zhu-ti/index.md)。
 
