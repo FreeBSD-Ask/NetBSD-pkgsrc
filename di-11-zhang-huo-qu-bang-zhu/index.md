@@ -9,4 +9,4 @@
 - 要查看单个变量的值，运行 `bmake show-var VARNAME=X`。
 - 要查看最常用变量的值，运行 `bmake show-all`。这些变量按主题分组。要查看单个主题的变量，运行 `bmake show-all-topic`，例如 `bmake show-all-fetch`。
 - tech-pkg 邮件列表：你可以[订阅](https://www.NetBSD.org/mailinglists/#tech-pkg)，然后[提出问题](mailto:tech-pkg@NetBSD.org)。
-- #pkgsrc IRC 频道，可以通过[网页浏览器](https://web.libera.chat/)访问，也可以使用 XChat 之类的专用聊天程序。任选一个用户名，加入 #pkgsrc 频道。
+- #pkgsrc IRC 频道，可以通过[网页浏览器](https://web.libera.chat/)访问，也可以使用 [XChat](http://xchat.org/) 之类的专用聊天程序。任选一个用户名，加入 #pkgsrc 频道。
