@@ -104,6 +104,7 @@
 | audit | 审计 | |
 | hardening | 加固 | |
 | mechanisms | 机制 | |
+| sanity check | 合理性检查 | 不用“健全性检查” |
 | caveat | 注意事项 | |
 | platform | 平台 | |
 | operating system | 操作系统 | |
