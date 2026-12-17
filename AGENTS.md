@@ -153,10 +153,12 @@ cargo run -q --manifest-path tools/guide-sync/Cargo.toml -- upstream --pin sourc
 
 1. **检测**：手动触发 `.github/workflows/upstream-check.yml`，或在本地运行 `guide-sync upstream`。退出码 3 表示上游有变化。
 2. **取源**：按上游最新提交生成新版本钉并取回：
+
    ```sh
    cargo run -q --manifest-path tools/guide-sync/Cargo.toml -- audit --write-pin source-pin.json --commit <新提交>
    cargo run -q --manifest-path tools/guide-sync/Cargo.toml -- fetch --pin source-pin.json
    ```
+
 3. **记版本钉**：把修订号、日期、字节数与 SHA-256 写回本文件与 `README.md`。
 4. **比对结构**：运行 `guide-sync structure`。英文章节数与 `SUMMARY.md`、文件数不一致时先修结构，再译内容。
 5. **逐段比对**：比较 `en/` 新旧版本（`git diff --no-index <旧> <新>` 或解包上一版对照），列出新增、删除、改写的段落。只译变更部分；未变更段落不得重译、改写或“顺手润色”。
@@ -267,6 +269,7 @@ cargo run -q --manifest-path tools/guide-sync/Cargo.toml -- upstream --pin sourc
 - 所有文本文件使用 UTF-8，**禁止 BOM**。
 - 换行符统一为 LF。
 - 文件末尾保留一个换行符。
+- 仓库根目录的 **.markdownlint.jsonc** 记录因与上述约定冲突而关闭的规则（中文行长、Makefile 制表符、提示符保真、跨代码块连续编号、纯文本邮箱、加粗词条、列表缩进、相邻引用块）。新增或调整规则须说明理由。
 
 ## 翻译流程
 

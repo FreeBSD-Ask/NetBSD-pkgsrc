@@ -226,4 +226,3 @@
 * [附录 F pkgsrc 指南的编辑规范](fu-lu-f-pkgsrc-zhi-nan-de-bian-ji-gui-fan/index.md)
     * [F.1.Make 目标](fu-lu-f-pkgsrc-zhi-nan-de-bian-ji-gui-fan/f.1.-make-mu-biao.md)
     * [F.2.流程](fu-lu-f-pkgsrc-zhi-nan-de-bian-ji-gui-fan/f.2.-liu-cheng.md)
-

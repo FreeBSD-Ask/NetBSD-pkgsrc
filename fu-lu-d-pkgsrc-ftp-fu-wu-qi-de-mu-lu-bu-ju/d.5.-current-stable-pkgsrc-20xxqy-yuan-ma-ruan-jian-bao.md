@@ -2,7 +2,7 @@
 
 这些目录包含“真正的”pkgsrc，即定义如何从源码归档创建二进制软件包的文件。
 
-**current**、**stable** 与 **pkgsrc-20xxQy** 各目录结构相同。每个都包含一个 **pkgsrc** 目录与一个 **pkgsrc.tar.{bz,gz,xz}** 文件。
+**current**、**stable** 与 **pkgsrc-20xxQy** 各目录结构相同。每个都包含 **pkgsrc** 目录与 **pkgsrc.tar.{bz,gz,xz}** 文件。
 
 **pkgsrc** 目录包含 CVS 仓库的快照，会定期更新。**pkgsrc.tar.{bz,gz,xz}** 文件包含与该目录相同的内容，可作为一个整体下载。
 

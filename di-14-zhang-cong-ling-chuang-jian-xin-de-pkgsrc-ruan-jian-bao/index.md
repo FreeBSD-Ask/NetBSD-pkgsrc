@@ -22,9 +22,9 @@ $ cd category
 $ url2pkg https://www.example.org/packages/package-1.0.tar.gz
 ```
 
-5. 检查解压出的文件，确定软件包的依赖。理想情况下，这些信息会在某个 **README** 文件中提到，但情况可能不同。对每个依赖，查明它在 pkgsrc 中的位置；如果该目录中有名为 **buildlink3.mk** 的文件，就在软件包 **Makefile** 的最后一行之前加入一行来引入该文件。如果 **buildlink3.mk** 文件不存在，必须先创建它。**buildlink3.mk** 文件确保提供该软件包的头文件和库。
+5. 检查解压出的文件，确定软件包的依赖。理想情况下，某个 **README** 文件中会提到这些信息，但情况可能不同。对每个依赖，查明它在 pkgsrc 中的位置；如果该目录中有名为 **buildlink3.mk** 的文件，就在软件包 **Makefile** 的最后一行之前加入一行来引入该文件。如果 **buildlink3.mk** 文件不存在，必须先创建它。**buildlink3.mk** 文件确保提供该软件包的头文件和库。
 
-   如果你只需要依赖软件包中的二进制文件，请在 Makefile 中加入一行 `DEPENDS`，指定依赖的版本以及在 pkgsrc 中的位置。该行应放在第三段。如果依赖只在构建软件包时需要，而使用软件包时不需要，请使用 `TOOL_DEPENDS` 或 `BUILD_DEPENDS` 而不是 `DEPENDS`。`TOOL_DEPENDS` 与 `BUILD_DEPENDS` 的区别出现在交叉编译时：`TOOL_DEPENDS` 是*原生*软件包，即为构建软件包所在平台构建的软件包；`BUILD_DEPENDS` 是*目标*软件包，即为软件包所针对平台构建的软件包。还有 `TEST_DEPENDS`，它指定仅用于在原生平台上使用上游项目自带测试套件测试所构建软件包的依赖。你的软件包可能如下所示：
+   如果你只需要依赖软件包中的二进制文件，请在 Makefile 中加入一行 `DEPENDS`，指定依赖的版本以及在 pkgsrc 中的位置。该行应放在第三段。如果依赖只在构建软件包时需要，而使用软件包时不需要，请使用 `TOOL_DEPENDS` 或 `BUILD_DEPENDS` 而不是 `DEPENDS`。`TOOL_DEPENDS` 与 `BUILD_DEPENDS` 的区别出现在交叉编译时：`TOOL_DEPENDS` 是*原生*软件包，即为构建软件包所在平台构建的软件包；`BUILD_DEPENDS` 是*目标*软件包，即为软件包所针对平台构建的软件包。还有 `TEST_DEPENDS`，它指定的依赖只用于在原生平台上用上游项目自带的测试套件测试所构建的软件包。你的软件包可能如下所示：
 
 ```sh
 [...]

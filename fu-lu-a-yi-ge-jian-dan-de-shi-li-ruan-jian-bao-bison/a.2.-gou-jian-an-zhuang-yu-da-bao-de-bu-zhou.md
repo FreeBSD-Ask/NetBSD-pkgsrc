@@ -107,7 +107,7 @@ cd .; for f in bison.info*;  do /usr/bin/install -c -o bin -g bin -m 644 $f /usr
 ===>  Registering installation for bison-1.25
 ```
 
-现在可以使用 bison；如果决定不需要它，也可以用 `pkg_delete bison` 将其移除。如果你决定要一个二进制软件包，现在就执行：
+现在可以使用 bison；如果决定不需要它，也可以用 `pkg_delete bison` 将其移除。如果你决定要二进制软件包，现在就执行：
 
 ```sh
 # make package

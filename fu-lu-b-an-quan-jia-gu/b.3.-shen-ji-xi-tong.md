@@ -40,7 +40,7 @@ Program Header:
 
 ## B.3.3.检查 full RELRO
 
-动态加载器在检测到 `BIND_NOW` 标志存在时会立即应用 RELRO：
+动态加载器在检测到 `BIND_NOW` 标志时会立即应用 RELRO：
 
 ```sh
 $ objdump -x /path/to/bin/ary
@@ -62,7 +62,7 @@ Dynamic Section:
 >
 > 用此方法检查 SSP 只在操作系统使用 `libssp` 时有效。近期的 NetBSD/FreeBSD/Linux 版本不使用 `libssp`。
 
-使用 SSP 构建目标文件、二进制文件和库，会影响生成文件中额外符号的存在：
+使用 SSP 构建目标文件、二进制文件和库，生成的文件中会多出额外符号：
 
 ```sh
 $ nm /path/to/bin/ary
@@ -71,6 +71,6 @@ $ nm /path/to/bin/ary
 0000000000600ea0 B __stack_chk_guard
 ```
 
-这可以说明该程序确实是在支持 SSP 的情况下构建的。
+这可以说明该程序确实是在支持 SSP 时构建的。
 
 如果设置了 `PKG_DEVELOPER` 且启用了 SSP，现在会（在支持的地方）自动执行此检查。

@@ -54,4 +54,4 @@ WARN: PLIST:5: "share/bison.hairy" should be sorted before "share/bison.simple".
 (Run "pkglint -F" to automatically fix some issues.)
 ```
 
-根据提供的命令行参数（见 [pkglint(1)](https://man.netbsd.org/pkglint.1)），会执行更多检查。例如使用 `pkglint -Wall` 进行非常彻底的检查。
+传入不同的命令行参数（见 [pkglint(1)](https://man.netbsd.org/pkglint.1)）可以执行更多检查。例如使用 `pkglint -Wall` 进行非常彻底的检查。
